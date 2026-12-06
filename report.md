@@ -1,7 +1,7 @@
 # Customer Churn Prediction: Report
 
 **Author:** Ankit
-**Notebook:** `Data_analysis_of_the_file.ipynb`
+**Notebook:** `churn_analysis.ipynb`
 **Data:** `churn-ml-data.csv`
 
 ## 1. Objective
